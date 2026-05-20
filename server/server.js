@@ -41,10 +41,13 @@ mongoose.connect(
 
 /* SERVER */
 
-app.listen(5000, () => {
+const PORT =
+  process.env.PORT || 5000;
+
+app.listen(PORT, () => {
 
   console.log(
-    "Servidor andando en puerto 5000"
+    `Servidor andando en puerto ${PORT}`
   );
 
 });
